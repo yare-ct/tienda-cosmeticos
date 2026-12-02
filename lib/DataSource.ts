@@ -45,3 +45,22 @@ export async function crearCosmetico(
     throw new Error(`Error al agregar cosmético: ${error.message}`);
   }
 }
+
+// OBTENER UN COSMÉTICO POR ID
+export async function getCosmeticoById(id: number): Promise<Cosmetico | null> {
+  const supabase = await createClient();
+
+  // Busca el cosmético cuyo id sea igual al de la URL
+  const { data, error } = await supabase
+    .from("cosmeticos")
+    .select("*")
+    .eq("id", id)
+    .single();
+
+  // Si no existe, regresa null
+  if (error) {
+    return null;
+  }
+
+  return data as Cosmetico;
+}
