@@ -10,7 +10,7 @@ export default async function Home() {
   const cosmeticos = await getCosmeticos();
 
   return (
-    <main className="min-h-screen bg-[#fdf8f6]">
+    <main className="min-h-screen bg-[#fce4ec]">
       {/* Encabezado */}
       <header className="border-b border-rose-100 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">

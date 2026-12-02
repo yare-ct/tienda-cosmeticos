@@ -9,7 +9,7 @@ export default async function AdminPage() {
   const cosmeticos = await getCosmeticos();
 
   return (
-    <main className="min-h-screen bg-[#fdf8f6] px-6 py-10">
+    <main className="min-h-screen bg-[#fce4ec] px-6 py-10">
       <div className="mx-auto max-w-6xl">
         {/* Encabezado con botones */}
         <div className="mb-6 flex flex-wrap items-center justify-between gap-4">

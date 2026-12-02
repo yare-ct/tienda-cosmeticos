@@ -27,7 +27,7 @@ export default async function ProductoPage({
     });
 
     return (
-        <main className="min-h-screen bg-[#fdf8f6] px-6 py-10">
+        <main className="min-h-screen bg-[#fce4ec] px-6 py-10">
             <div className="mx-auto max-w-5xl">
                 {/* Botón para regresar */}
                 <Link
