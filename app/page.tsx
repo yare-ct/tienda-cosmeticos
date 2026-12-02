@@ -1,7 +1,6 @@
 //app/page.tsx
 // Página pública de la tienda
 
-import Link from "next/link";
 import { getCosmeticos } from "@/lib/DataSource";
 import CosmeticoCard from "./components/CosmeticoCard";
 
@@ -15,12 +14,7 @@ export default async function Home() {
       <header className="border-b border-rose-100 bg-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
           <span className="text-xl font-bold text-rose-600">Tienda de Cosméticos Yareli CT🌸</span>
-          <Link
-            href="/admin"
-            className="rounded-full border border-rose-200 px-4 py-2 text-sm text-rose-600 hover:bg-rose-50"
-          >
-            Administrar
-          </Link>
+        
         </div>
       </header>
 
